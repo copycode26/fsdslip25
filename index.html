@@ -1,0 +1,26 @@
+
+
+<html>
+    <body>
+        <h1>Backgrounfd color changes automatically</h1>
+        <script>
+        const colors = ["red","blue","green","yellow","orange","pink"];
+        let index = 0;
+
+        function changeColor()
+        {
+            document.body.style.backgroundColor=colors[index];
+            index++;
+
+            if(index >= colors.length){
+                index = 0;
+            }
+        }
+
+        window.onload=function(){
+            setInterval(changeColor,1000);
+        }
+    </script>
+    </body>
+    
+</html>
